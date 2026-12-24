@@ -1,0 +1,1 @@
+this is very easy to use and if you need instructions you might be slow but that's ok, so first thing you do is open the exe and go into a game, click inject and wait for your scripts to load. ez pz. 
