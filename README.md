@@ -29,6 +29,7 @@ rent on their own workflow.
 ## What it isn't
 
 - Not a re-skinned fork of someone else's closed binary.
-- Not a data harvester — no account scraping, no telemetry you didn't ask for.
+- Not a data harvester,
+- no account scraping, no telemetry you didn't ask for.
 - Not monetized through a premium tier hiding the good features.
 
